@@ -1730,20 +1730,11 @@
                     <p xml:id="video">
                         <hi rend="strong">Experiments using artificial intelligence tools for
                             historical inquiry</hi> (Video and transcript)</p>
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="r1eGaJuS" data-video-id="6365048608112"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/r1eGaJuS_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=OmlivrUcMbA">
+                            <desc>Experiments using artificial intelligence tools for historical inquiry</desc>
+                        </media>
+                    </figure>
                     <p>WICENTOWSKI: Thank you, Adam. Good morning, everyone. I always appreciate the
                         opportunity to speak at this forum about the Office of the Historian’s
                         digital initiatives.</p>
@@ -7754,20 +7745,11 @@
                     <p xml:id="video"><hi rend="strong">Report on the Origins and Evolution of the
                                 <hi rend="italic">Foreign Relations</hi> Digital Edition</hi> (Video
                         and transcript)</p>
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="r1eGaJuS" data-video-id="6275999080001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/r1eGaJuS_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=FP9H-w11FaE">
+                            <desc>Report on the Origins and Evolution of the Foreign Relations Digital Edition</desc>
+                        </media>
+                    </figure>
                     <p>Welcome everyone, and thank you for attending this presentation. I’m pleased
                         to see so many here who have contributed to the initiatives I’ll be
                         discussing, and I’d like to thank Richard Immerman and all of the members of
